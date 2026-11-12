@@ -2,7 +2,11 @@
 // Compare .bib entries against Zotero SQLite database with field mapping awareness.
 
 import Foundation
+#if os(Linux)
+internal import SwiftToolchainCSQLite
+#else
 import SQLite3
+#endif
 
 // MARK: - Zotero Lite Reader (minimal, just for diff)
 
